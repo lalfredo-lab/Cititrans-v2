@@ -1,0 +1,21 @@
+[
+  { "route_id": "R01", "origin": "JKT-FX",  "destination": "BDG-PST", "travel_time": { "peak_min": 240, "offpeak_min": 180 } },
+  { "route_id": "R02", "origin": "JKT-FX",  "destination": "BDG-CWK", "travel_time": { "peak_min": 260, "offpeak_min": 200 } },
+  { "route_id": "R03", "origin": "JKT-FX",  "destination": "BDG-BBT", "travel_time": { "peak_min": 270, "offpeak_min": 215 } },
+  { "route_id": "R04", "origin": "JKT-KG",  "destination": "BDG-PST", "travel_time": { "peak_min": 260, "offpeak_min": 200 } },
+  { "route_id": "R05", "origin": "JKT-KG",  "destination": "BDG-CWK", "travel_time": { "peak_min": 275, "offpeak_min": 215 } },
+  { "route_id": "R06", "origin": "JKT-KG",  "destination": "BDG-BBT", "travel_time": { "peak_min": 285, "offpeak_min": 225 } },
+  { "route_id": "R07", "origin": "JKT-CLD", "destination": "BDG-PST", "travel_time": { "peak_min": 230, "offpeak_min": 175 } },
+  { "route_id": "R08", "origin": "JKT-CLD", "destination": "BDG-CWK", "travel_time": { "peak_min": 245, "offpeak_min": 190 } },
+  { "route_id": "R09", "origin": "JKT-CLD", "destination": "BDG-BBT", "travel_time": { "peak_min": 255, "offpeak_min": 200 } },
+
+  { "route_id": "R10", "origin": "BDG-PST", "destination": "JKT-FX",  "travel_time": { "peak_min": 220, "offpeak_min": 175 } },
+  { "route_id": "R11", "origin": "BDG-PST", "destination": "JKT-KG",  "travel_time": { "peak_min": 240, "offpeak_min": 195 } },
+  { "route_id": "R12", "origin": "BDG-PST", "destination": "JKT-CLD", "travel_time": { "peak_min": 215, "offpeak_min": 170 } },
+  { "route_id": "R13", "origin": "BDG-CWK", "destination": "JKT-FX",  "travel_time": { "peak_min": 240, "offpeak_min": 195 } },
+  { "route_id": "R14", "origin": "BDG-CWK", "destination": "JKT-KG",  "travel_time": { "peak_min": 255, "offpeak_min": 210 } },
+  { "route_id": "R15", "origin": "BDG-CWK", "destination": "JKT-CLD", "travel_time": { "peak_min": 235, "offpeak_min": 185 } },
+  { "route_id": "R16", "origin": "BDG-BBT", "destination": "JKT-FX",  "travel_time": { "peak_min": 255, "offpeak_min": 205 } },
+  { "route_id": "R17", "origin": "BDG-BBT", "destination": "JKT-KG",  "travel_time": { "peak_min": 270, "offpeak_min": 220 } },
+  { "route_id": "R18", "origin": "BDG-BBT", "destination": "JKT-CLD", "travel_time": { "peak_min": 245, "offpeak_min": 195 } }
+]

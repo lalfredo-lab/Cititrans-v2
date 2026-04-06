@@ -1,0 +1,176 @@
+[
+  {
+    "trip_id": "TR-20260327-001",
+    "template_id": "T01", "route_id": "R01",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T07:00:00",
+    "estimated_arrival_datetime": "2026-03-27T11:00:00",
+    "vehicle_id": "V01", "driver_id": "D01",
+    "seat_capacity": 8, "booked_seats": 7,
+    "load_factor": 0.875,
+    "status": "scheduled",
+    "generated_by": "system",
+    "conflicts": []
+  },
+  {
+    "trip_id": "TR-20260327-002",
+    "template_id": "T02", "route_id": "R01",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T10:00:00",
+    "estimated_arrival_datetime": "2026-03-27T13:15:00",
+    "vehicle_id": "V07", "driver_id": "D07",
+    "seat_capacity": 8, "booked_seats": 5,
+    "load_factor": 0.625,
+    "status": "scheduled",
+    "generated_by": "system",
+    "conflicts": []
+  },
+  {
+    "trip_id": "TR-20260327-003",
+    "template_id": "T03", "route_id": "R01",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T15:00:00",
+    "estimated_arrival_datetime": "2026-03-27T18:15:00",
+    "vehicle_id": "V01", "driver_id": "D01",
+    "seat_capacity": 8, "booked_seats": 2,
+    "load_factor": 0.25,
+    "status": "draft",
+    "generated_by": "system",
+    "conflicts": [
+      {
+        "type": "low_demand",
+        "severity": "warning",
+        "message": "Only 2 bookings. Below minimum threshold of 3. Consider merging with another trip or cancelling."
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-20260327-004",
+    "template_id": "T06", "route_id": "R04",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T08:00:00",
+    "estimated_arrival_datetime": "2026-03-27T12:20:00",
+    "vehicle_id": "V02", "driver_id": "D02",
+    "seat_capacity": 8, "booked_seats": 8,
+    "load_factor": 1.0,
+    "status": "scheduled",
+    "generated_by": "system",
+    "conflicts": []
+  },
+  {
+    "trip_id": "TR-20260327-005",
+    "template_id": "T07", "route_id": "R04",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T14:00:00",
+    "estimated_arrival_datetime": "2026-03-27T17:22:00",
+    "vehicle_id": "V02", "driver_id": "D08",
+    "seat_capacity": 8, "booked_seats": 6,
+    "load_factor": 0.75,
+    "status": "scheduled",
+    "generated_by": "system",
+    "conflicts": []
+  },
+  {
+    "trip_id": "TR-20260327-006",
+    "template_id": "T09", "route_id": "R07",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T07:30:00",
+    "estimated_arrival_datetime": "2026-03-27T11:22:00",
+    "vehicle_id": "V03", "driver_id": "D03",
+    "seat_capacity": 8, "booked_seats": 6,
+    "load_factor": 0.75,
+    "status": "scheduled",
+    "generated_by": "system",
+    "conflicts": []
+  },
+  {
+    "trip_id": "TR-20260327-007",
+    "template_id": "T11", "route_id": "R10",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T07:00:00",
+    "estimated_arrival_datetime": "2026-03-27T10:40:00",
+    "vehicle_id": "V04", "driver_id": "D09",
+    "seat_capacity": 8, "booked_seats": 8,
+    "load_factor": 1.0,
+    "status": "scheduled",
+    "generated_by": "system",
+    "conflicts": [
+      {
+        "type": "driver_rest_violation",
+        "severity": "critical",
+        "message": "Driver D09 (Irwan Saputra) last trip ended at 10:30 today. Less than 8 hours rest before this trip. Manual review required."
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-20260327-008",
+    "template_id": "T12", "route_id": "R10",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T13:00:00",
+    "estimated_arrival_datetime": "2026-03-27T16:00:00",
+    "vehicle_id": "V09", "driver_id": "D04",
+    "seat_capacity": 8, "booked_seats": 5,
+    "load_factor": 0.625,
+    "status": "scheduled",
+    "generated_by": "system",
+    "conflicts": []
+  },
+  {
+    "trip_id": "TR-20260327-009",
+    "template_id": "T13", "route_id": "R10",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T17:00:00",
+    "estimated_arrival_datetime": "2026-03-27T20:30:00",
+    "vehicle_id": "V04", "driver_id": "D04",
+    "seat_capacity": 8, "booked_seats": 7,
+    "load_factor": 0.875,
+    "status": "scheduled",
+    "generated_by": "system",
+    "conflicts": []
+  },
+  {
+    "trip_id": "TR-20260327-010",
+    "template_id": "T14", "route_id": "R11",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T07:00:00",
+    "estimated_arrival_datetime": "2026-03-27T11:03:00",
+    "vehicle_id": "V05", "driver_id": "D06",
+    "seat_capacity": 8, "booked_seats": 4,
+    "load_factor": 0.5,
+    "status": "draft",
+    "generated_by": "system",
+    "conflicts": [
+      {
+        "type": "vehicle_maintenance",
+        "severity": "critical",
+        "message": "Vehicle V05 (D 2222 CTT) is currently under maintenance. Assign a different vehicle before activating."
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-20260327-011",
+    "template_id": "T15", "route_id": "R11",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T16:00:00",
+    "estimated_arrival_datetime": "2026-03-27T19:18:00",
+    "vehicle_id": "V09", "driver_id": "D06",
+    "seat_capacity": 8, "booked_seats": 6,
+    "load_factor": 0.75,
+    "status": "scheduled",
+    "generated_by": "system",
+    "conflicts": []
+  },
+  {
+    "trip_id": "TR-20260327-012",
+    "template_id": "T17", "route_id": "R16",
+    "trip_date": "2026-03-27",
+    "departure_datetime": "2026-03-27T07:00:00",
+    "estimated_arrival_datetime": "2026-03-27T11:15:00",
+    "vehicle_id": "V06", "driver_id": "D10",
+    "seat_capacity": 8, "booked_seats": 5,
+    "load_factor": 0.625,
+    "status": "scheduled",
+    "generated_by": "system",
+    "conflicts": []
+  }
+]

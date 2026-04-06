@@ -1,0 +1,33 @@
+[
+  { "record_id": "HTT-001", "route_id": "R01", "departure_time_slot": "07:00", "day_type": "weekday", "actual_duration_min": 235, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-002", "route_id": "R01", "departure_time_slot": "07:00", "day_type": "weekday", "actual_duration_min": 248, "recorded_date": "2026-03-24" },
+  { "record_id": "HTT-003", "route_id": "R01", "departure_time_slot": "10:00", "day_type": "weekday", "actual_duration_min": 188, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-004", "route_id": "R01", "departure_time_slot": "10:00", "day_type": "weekday", "actual_duration_min": 195, "recorded_date": "2026-03-24" },
+  { "record_id": "HTT-005", "route_id": "R01", "departure_time_slot": "15:00", "day_type": "weekday", "actual_duration_min": 205, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-006", "route_id": "R01", "departure_time_slot": "07:00", "day_type": "weekend", "actual_duration_min": 185, "recorded_date": "2026-03-22" },
+  { "record_id": "HTT-007", "route_id": "R01", "departure_time_slot": "10:00", "day_type": "weekend", "actual_duration_min": 183, "recorded_date": "2026-03-22" },
+
+  { "record_id": "HTT-008", "route_id": "R04", "departure_time_slot": "08:00", "day_type": "weekday", "actual_duration_min": 258, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-009", "route_id": "R04", "departure_time_slot": "08:00", "day_type": "weekday", "actual_duration_min": 265, "recorded_date": "2026-03-24" },
+  { "record_id": "HTT-010", "route_id": "R04", "departure_time_slot": "14:00", "day_type": "weekday", "actual_duration_min": 202, "recorded_date": "2026-03-23" },
+
+  { "record_id": "HTT-011", "route_id": "R07", "departure_time_slot": "07:30", "day_type": "weekday", "actual_duration_min": 228, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-012", "route_id": "R07", "departure_time_slot": "07:30", "day_type": "weekday", "actual_duration_min": 235, "recorded_date": "2026-03-24" },
+
+  { "record_id": "HTT-013", "route_id": "R10", "departure_time_slot": "07:00", "day_type": "weekday", "actual_duration_min": 218, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-014", "route_id": "R10", "departure_time_slot": "07:00", "day_type": "weekday", "actual_duration_min": 222, "recorded_date": "2026-03-24" },
+  { "record_id": "HTT-015", "route_id": "R10", "departure_time_slot": "13:00", "day_type": "weekday", "actual_duration_min": 180, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-016", "route_id": "R10", "departure_time_slot": "17:00", "day_type": "weekday", "actual_duration_min": 210, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-017", "route_id": "R10", "departure_time_slot": "07:00", "day_type": "weekend", "actual_duration_min": 178, "recorded_date": "2026-03-21" },
+  { "record_id": "HTT-018", "route_id": "R10", "departure_time_slot": "13:00", "day_type": "weekend", "actual_duration_min": 173, "recorded_date": "2026-03-21" },
+
+  { "record_id": "HTT-019", "route_id": "R11", "departure_time_slot": "07:00", "day_type": "weekday", "actual_duration_min": 243, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-020", "route_id": "R11", "departure_time_slot": "16:00", "day_type": "weekday", "actual_duration_min": 198, "recorded_date": "2026-03-23" },
+
+  { "record_id": "HTT-021", "route_id": "R16", "departure_time_slot": "07:00", "day_type": "weekday", "actual_duration_min": 260, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-022", "route_id": "R16", "departure_time_slot": "07:00", "day_type": "weekday", "actual_duration_min": 253, "recorded_date": "2026-03-24" },
+
+  { "record_id": "HTT-023", "route_id": "R02", "departure_time_slot": "09:00", "day_type": "weekday", "actual_duration_min": 258, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-024", "route_id": "R03", "departure_time_slot": "09:00", "day_type": "weekday", "actual_duration_min": 272, "recorded_date": "2026-03-23" },
+  { "record_id": "HTT-025", "route_id": "R12", "departure_time_slot": "08:00", "day_type": "weekday", "actual_duration_min": 213, "recorded_date": "2026-03-24" }
+]

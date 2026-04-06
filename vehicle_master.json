@@ -1,0 +1,62 @@
+[
+  {
+    "vehicle_id": "V01", "type": "HiAce", "capacity": 8,
+    "plate_number": "B 1234 CTR", "current_pool": "JKT-FX",
+    "status": "active", "next_maintenance_date": "2026-04-15",
+    "manufacture_year": 2021, "last_service_date": "2026-01-15"
+  },
+  {
+    "vehicle_id": "V02", "type": "HiAce", "capacity": 8,
+    "plate_number": "B 5678 CTR", "current_pool": "JKT-KG",
+    "status": "active", "next_maintenance_date": "2026-05-01",
+    "manufacture_year": 2021, "last_service_date": "2026-02-01"
+  },
+  {
+    "vehicle_id": "V03", "type": "HiAce", "capacity": 8,
+    "plate_number": "B 9012 CTR", "current_pool": "JKT-CLD",
+    "status": "active", "next_maintenance_date": "2026-04-20",
+    "manufacture_year": 2022, "last_service_date": "2026-01-20"
+  },
+  {
+    "vehicle_id": "V04", "type": "HiAce", "capacity": 8,
+    "plate_number": "D 1111 CTT", "current_pool": "BDG-PST",
+    "status": "active", "next_maintenance_date": "2026-04-10",
+    "manufacture_year": 2020, "last_service_date": "2026-01-10"
+  },
+  {
+    "vehicle_id": "V05", "type": "HiAce", "capacity": 8,
+    "plate_number": "D 2222 CTT", "current_pool": "BDG-CWK",
+    "status": "maintenance", "next_maintenance_date": "2026-03-28",
+    "manufacture_year": 2020, "last_service_date": "2025-12-28"
+  },
+  {
+    "vehicle_id": "V06", "type": "HiAce", "capacity": 8,
+    "plate_number": "D 3333 CTT", "current_pool": "BDG-BBT",
+    "status": "active", "next_maintenance_date": "2026-05-15",
+    "manufacture_year": 2022, "last_service_date": "2026-02-15"
+  },
+  {
+    "vehicle_id": "V07", "type": "HiAce", "capacity": 8,
+    "plate_number": "B 4444 CTR", "current_pool": "JKT-FX",
+    "status": "active", "next_maintenance_date": "2026-06-01",
+    "manufacture_year": 2023, "last_service_date": "2026-03-01"
+  },
+  {
+    "vehicle_id": "V08", "type": "HiAce", "capacity": 8,
+    "plate_number": "B 5555 CTR", "current_pool": "JKT-KG",
+    "status": "active", "next_maintenance_date": "2026-04-25",
+    "manufacture_year": 2022, "last_service_date": "2026-01-25"
+  },
+  {
+    "vehicle_id": "V09", "type": "HiAce", "capacity": 8,
+    "plate_number": "D 6666 CTT", "current_pool": "BDG-PST",
+    "status": "active", "next_maintenance_date": "2026-05-20",
+    "manufacture_year": 2023, "last_service_date": "2026-02-20"
+  },
+  {
+    "vehicle_id": "V10", "type": "HiAce", "capacity": 8,
+    "plate_number": "B 7777 CTR", "current_pool": "JKT-CLD",
+    "status": "active", "next_maintenance_date": "2026-04-30",
+    "manufacture_year": 2021, "last_service_date": "2026-01-30"
+  }
+]

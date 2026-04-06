@@ -1,0 +1,8 @@
+[
+  { "pool_id": "JKT-FX",  "name": "FX Sudirman",   "city": "Jakarta", "address": "Jl. Jend. Sudirman, Jakarta Pusat",   "lat": -6.2253,  "lng": 106.8006 },
+  { "pool_id": "JKT-KG",  "name": "Kelapa Gading",  "city": "Jakarta", "address": "Jl. Kelapa Gading Raya, Jakarta Utara", "lat": -6.1589,  "lng": 106.9000 },
+  { "pool_id": "JKT-CLD", "name": "Cilandak",        "city": "Jakarta", "address": "Jl. Cilandak KKO, Jakarta Selatan",     "lat": -6.2896,  "lng": 106.7979 },
+  { "pool_id": "BDG-PST", "name": "Pasteur",          "city": "Bandung", "address": "Jl. Dr. Djunjunan, Bandung",            "lat": -6.8936,  "lng": 107.5768 },
+  { "pool_id": "BDG-CWK", "name": "Ciwalk",           "city": "Bandung", "address": "Jl. Cihampelas, Bandung",               "lat": -6.8938,  "lng": 107.6061 },
+  { "pool_id": "BDG-BBT", "name": "Buah Batu",        "city": "Bandung", "address": "Jl. Buah Batu, Bandung",                "lat": -6.9456,  "lng": 107.6353 }
+]

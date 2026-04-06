@@ -1,0 +1,110 @@
+[
+  {
+    "template_id": "T01", "route_id": "R01", "departure_time": "07:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T02", "route_id": "R01", "departure_time": "10:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T03", "route_id": "R01", "departure_time": "15:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T04", "route_id": "R02", "departure_time": "09:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T05", "route_id": "R03", "departure_time": "09:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T06", "route_id": "R04", "departure_time": "08:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T07", "route_id": "R04", "departure_time": "14:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T08", "route_id": "R05", "departure_time": "08:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T09", "route_id": "R07", "departure_time": "07:30",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T10", "route_id": "R09", "departure_time": "09:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T11", "route_id": "R10", "departure_time": "07:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T12", "route_id": "R10", "departure_time": "13:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T13", "route_id": "R10", "departure_time": "17:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T14", "route_id": "R11", "departure_time": "07:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T15", "route_id": "R11", "departure_time": "16:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T16", "route_id": "R12", "departure_time": "08:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T17", "route_id": "R16", "departure_time": "07:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "min_passengers_to_activate": 3, "is_active": true
+  },
+  {
+    "template_id": "T18", "route_id": "R18", "departure_time": "14:00",
+    "vehicle_type": "HiAce", "seat_capacity": 8,
+    "days_of_week": ["Mon","Tue","Wed","Thu","Fri"],
+    "min_passengers_to_activate": 3, "is_active": true
+  }
+]

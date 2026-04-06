@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Driver Registry — Cititrans Management System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+<div class="app-layout">
+
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="sidebar-brand-icon">
+        <svg viewBox="0 0 24 24"><path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/></svg>
+      </div>
+      <div>
+        <div class="sidebar-brand-name">Cititrans</div>
+        <div class="sidebar-brand-sub">Management System</div>
+      </div>
+    </div>
+        <nav class="sidebar-nav">
+      <a href="dashboard.html" class="nav-item">
+        <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.4"/><rect x="9" y="1" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.4"/><rect x="1" y="9" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.4"/><rect x="9" y="9" width="6" height="6" rx="1.5" stroke="currentColor" stroke-width="1.4"/></svg>
+        Dashboard
+      </a>
+
+      <div class="nav-section">
+        <div class="nav-section-label">Smart Planning</div>
+        <a href="routes.html" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><circle cx="3" cy="8" r="2" stroke="currentColor" stroke-width="1.4"/><circle cx="13" cy="8" r="2" stroke="currentColor" stroke-width="1.4"/><path d="M5 8h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M9.5 6L12 8l-2.5 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Master Route
+        </a>
+        <a href="templates.html" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><rect x="1.5" y="1.5" width="13" height="13" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M1.5 5.5h13M6 5.5v9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          Master Schedule
+        </a>
+        <a href="route_optimization.html" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><path d="M1.5 11.5l3.5-5.5 3.5 4 3-3 3 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Route Optimization
+        </a>
+        <a href="booking_orders.html" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><path d="M3 2h10v12l-2-1.5L9 14 8 12.5 7 14l-2-1.5L3 14V2z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M5.5 6h5M5.5 8.5h3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          Booking Orders
+        </a>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-label">Resource Management</div>
+        <a href="drivers.html" class="nav-item active">
+          <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="5.5" r="2.5" stroke="currentColor" stroke-width="1.4"/><path d="M2.5 14c0-2.21 2.462-4 5.5-4s5.5 1.79 5.5 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          Driver Registry
+        </a>
+        <a href="vehicles.html" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><path d="M3.5 10L4.8 5.8A1.5 1.5 0 0 1 6.2 5h3.6a1.5 1.5 0 0 1 1.4 1l1.3 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><rect x="1.5" y="9.5" width="13" height="4" rx="1" stroke="currentColor" stroke-width="1.4"/><circle cx="4.5" cy="13.5" r="0.8" fill="currentColor"/><circle cx="11.5" cy="13.5" r="0.8" fill="currentColor"/></svg>
+          Fleet Registry
+        </a>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-label">Control Tower</div>
+        <a href="schedule.html" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3l2.5 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Trip Assignment
+        </a>
+        <a href="dispatch.html" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="2" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4"/><path d="M8 1.5V4M8 12v2.5M1.5 8H4M12 8h2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+          Live Dispatch
+        </a>
+      </div>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar">AS</div>
+        <div class="sidebar-user-info">
+          <div class="sidebar-user-name">Admin Surya</div>
+          <div class="sidebar-user-role">Operations Manager</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-area">
+    <header class="topbar">
+      <div class="topbar-breadcrumb">
+        <span class="bc-root">Resource Management</span>
+        <span class="bc-sep">/</span>
+        <span class="bc-page">Driver Registry</span>
+      </div>
+      <span class="topbar-date">Thu, 26 March 2026</span>
+    </header>
+
+    <main class="page-content">
+      <div class="page-header">
+        <div class="page-header-text">
+          <h1>Driver Registry</h1>
+          <p>All registered drivers — availability, license status, and rest tracking</p>
+        </div>
+        <div class="page-header-actions">
+          <button class="btn btn-secondary btn-md">Export</button>
+          <button class="btn btn-primary btn-md">
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            Add Driver
+          </button>
+        </div>
+      </div>
+
+      <!-- Summary Stats -->
+      <div class="stats-grid" style="grid-template-columns:repeat(3,1fr);">
+        <div class="stat-card">
+          <div class="stat-icon green">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="5.5" r="2.5" stroke="currentColor" stroke-width="1.4"/><path d="M2.5 14c0-2.21 2.462-4 5.5-4s5.5 1.79 5.5 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </div>
+          <div class="stat-body">
+            <div class="stat-value">8</div>
+            <div class="stat-label">Active Drivers</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon amber">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="8" cy="11" r="0.8" fill="currentColor"/></svg>
+          </div>
+          <div class="stat-body">
+            <div class="stat-value">1</div>
+            <div class="stat-label">Day Off</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon red">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="none"><rect x="1.5" y="2.5" width="13" height="12" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 1.5v2M10.5 1.5v2M1.5 7h13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </div>
+          <div class="stat-body">
+            <div class="stat-value">1</div>
+            <div class="stat-label">License Expiring Soon</div>
+            <div class="stat-sub">Within 12 months</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="filter-bar">
+          <input class="form-input-sm" type="text" placeholder="Search driver name..." id="driverSearch" style="width:200px;" />
+          <span class="filter-label" style="margin-left:8px;">Status:</span>
+          <select class="form-select" id="statusFilter">
+            <option value="all">All Status</option>
+            <option value="active">Active</option>
+            <option value="off">Day Off</option>
+          </select>
+          <span class="filter-label" style="margin-left:8px;">Home Pool:</span>
+          <select class="form-select" id="poolFilter">
+            <option value="all">All Pools</option>
+            <option>JKT-FX</option>
+            <option>JKT-KG</option>
+            <option>JKT-CLD</option>
+            <option>BDG-PST</option>
+            <option>BDG-CWK</option>
+            <option>BDG-BBT</option>
+          </select>
+          <span class="badge blue" style="margin-left:auto;">10 drivers</span>
+        </div>
+        <div class="table-wrapper">
+          <table class="data-table" id="driverTable">
+            <thead>
+              <tr>
+                <th>Driver ID</th>
+                <th>Name</th>
+                <th>Home Pool</th>
+                <th>Status</th>
+                <th>License Type</th>
+                <th>License Expiry</th>
+                <th>Max Daily Hours</th>
+                <th>Last Trip Ended</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-status="active" data-pool="JKT-FX" data-name="budi santoso">
+                <td class="td-mono">D01</td>
+                <td>
+                  <div class="flex-center gap-8">
+                    <div style="width:32px;height:32px;background:#EFF4FD;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#1E64DC;flex-shrink:0;">BS</div>
+                    <span class="font-semibold">Budi Santoso</span>
+                  </div>
+                </td>
+                <td><span class="pool-tag">JKT-FX</span></td>
+                <td><span class="badge success"><span class="badge-dot"></span>Active</span></td>
+                <td class="td-muted">SIM B2 Umum</td>
+                <td class="td-muted">15 Aug 2027</td>
+                <td class="td-muted">8 hrs</td>
+                <td class="td-muted">Mar 25, 18:30</td>
+                <td><div style="display:flex;gap:6px;"><button class="btn btn-ghost btn-sm">Edit</button><button class="btn btn-ghost btn-sm">View</button></div></td>
+              </tr>
+              <tr data-status="active" data-pool="JKT-KG" data-name="andi pratama">
+                <td class="td-mono">D02</td>
+                <td>
+                  <div class="flex-center gap-8">
+                    <div style="width:32px;height:32px;background:#EFF4FD;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#1E64DC;flex-shrink:0;">AP</div>
+                    <span class="font-semibold">Andi Pratama</span>
+                  </div>
+                </td>
+                <td><span class="pool-tag">JKT-KG</span></td>
+                <td><span class="badge success"><span class="badge-dot"></span>Active</span></td>
+                <td class="td-muted">SIM B2 Umum</td>
+                <td class="td-muted">20 Mar 2027</td>
+                <td class="td-muted">8 hrs</td>
+                <td class="td-muted">Mar 25, 20:00</td>
+                <td><div style="display:flex;gap:6px;"><button class="btn btn-ghost btn-sm">Edit</button><button class="btn btn-ghost btn-sm">View</button></div></td>
+              </tr>
+              <tr data-status="active" data-pool="JKT-CLD" data-name="rizky hidayat">
+                <td class="td-mono">D03</td>
+                <td>
+                  <div class="flex-center gap-8">
+                    <div style="width:32px;height:32px;background:#EFF4FD;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#1E64DC;flex-shrink:0;">RH</div>
+                    <span class="font-semibold">Rizky Hidayat</span>
+                  </div>
+                </td>
+                <td><span class="pool-tag">JKT-CLD</span></td>
+                <td><span class="badge success"><span class="badge-dot"></span>Active</span></td>
+                <td class="td-muted">SIM B2 Umum</td>
+                <td class="td-muted">10 Jan 2028</td>
+                <td class="td-muted">8 hrs</td>
+                <td class="td-muted">Mar 25, 17:00</td>
+                <td><div style="display:flex;gap:6px;"><button class="btn btn-ghost btn-sm">Edit</button><button class="btn btn-ghost btn-sm">View</button></div></td>
+              </tr>
+              <tr data-status="active" data-pool="BDG-PST" data-name="agus setiawan">
+                <td class="td-mono">D04</td>
+                <td>
+                  <div class="flex-center gap-8">
+                    <div style="width:32px;height:32px;background:#EFF4FD;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#1E64DC;flex-shrink:0;">AS</div>
+                    <span class="font-semibold">Agus Setiawan</span>
+                  </div>
+                </td>
+                <td><span class="pool-tag">BDG-PST</span></td>
+                <td><span class="badge success"><span class="badge-dot"></span>Active</span></td>
+                <td class="td-muted">SIM B2 Umum</td>
+                <td class="td-muted">30 Jun 2027</td>
+                <td class="td-muted">8 hrs</td>
+                <td class="td-muted">Mar 25, 19:00</td>
+                <td><div style="display:flex;gap:6px;"><button class="btn btn-ghost btn-sm">Edit</button><button class="btn btn-ghost btn-sm">View</button></div></td>
+              </tr>
+              <tr data-status="off" data-pool="BDG-CWK" data-name="dedi kurniawan">
+                <td class="td-mono">D05</td>
+                <td>
+                  <div class="flex-center gap-8">
+                    <div style="width:32px;height:32px;background:#F3F4F6;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#9CA3AF;flex-shrink:0;">DK</div>
+                    <span class="font-semibold" style="color:var(--color-text-muted);">Dedi Kurniawan</span>
+                  </div>
+                </td>
+                <td><span class="pool-tag">BDG-CWK</span></td>
+                <td><span class="badge neutral"><span class="badge-dot"></span>Day Off</span></td>
+                <td class="td-muted">SIM B2 Umum</td>
+                <td style="color:var(--color-warning-text);font-weight:600;font-size:13px;">05 Nov 2026 ⚠️</td>
+                <td class="td-muted">8 hrs</td>
+                <td class="td-muted">Mar 24, 18:00</td>
+                <td><div style="display:flex;gap:6px;"><button class="btn btn-ghost btn-sm">Edit</button><button class="btn btn-ghost btn-sm">View</button></div></td>
+              </tr>
+              <tr data-status="active" data-pool="BDG-BBT" data-name="eko wahyudi">
+                <td class="td-mono">D06</td>
+                <td>
+                  <div class="flex-center gap-8">
+                    <div style="width:32px;height:32px;background:#EFF4FD;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#1E64DC;flex-shrink:0;">EW</div>
+                    <span class="font-semibold">Eko Wahyudi</span>
+                  </div>
+                </td>
+                <td><span class="pool-tag">BDG-BBT</span></td>
+                <td><span class="badge success"><span class="badge-dot"></span>Active</span></td>
+                <td class="td-muted">SIM B2 Umum</td>
+                <td class="td-muted">22 Sep 2027</td>
+                <td class="td-muted">8 hrs</td>
+                <td class="td-muted">Mar 25, 16:00</td>
+                <td><div style="display:flex;gap:6px;"><button class="btn btn-ghost btn-sm">Edit</button><button class="btn btn-ghost btn-sm">View</button></div></td>
+              </tr>
+              <tr data-status="active" data-pool="JKT-FX" data-name="fajar nugroho">
+                <td class="td-mono">D07</td>
+                <td>
+                  <div class="flex-center gap-8">
+                    <div style="width:32px;height:32px;background:#EFF4FD;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#1E64DC;flex-shrink:0;">FN</div>
+                    <span class="font-semibold">Fajar Nugroho</span>
+                  </div>
+                </td>
+                <td><span class="pool-tag">JKT-FX</span></td>
+                <td><span class="badge success"><span class="badge-dot"></span>Active</span></td>
+                <td class="td-muted">SIM B2 Umum</td>
+                <td class="td-muted">18 Apr 2028</td>
+                <td class="td-muted">8 hrs</td>
+                <td class="td-muted">Mar 25, 21:00</td>
+                <td><div style="display:flex;gap:6px;"><button class="btn btn-ghost btn-sm">Edit</button><button class="btn btn-ghost btn-sm">View</button></div></td>
+              </tr>
+              <tr data-status="active" data-pool="JKT-KG" data-name="hendra wijaya">
+                <td class="td-mono">D08</td>
+                <td>
+                  <div class="flex-center gap-8">
+                    <div style="width:32px;height:32px;background:#EFF4FD;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#1E64DC;flex-shrink:0;">HW</div>
+                    <span class="font-semibold">Hendra Wijaya</span>
+                  </div>
+                </td>
+                <td><span class="pool-tag">JKT-KG</span></td>
+                <td><span class="badge success"><span class="badge-dot"></span>Active</span></td>
+                <td class="td-muted">SIM B2 Umum</td>
+                <td class="td-muted">01 Dec 2027</td>
+                <td class="td-muted">8 hrs</td>
+                <td class="td-muted">Mar 25, 18:30</td>
+                <td><div style="display:flex;gap:6px;"><button class="btn btn-ghost btn-sm">Edit</button><button class="btn btn-ghost btn-sm">View</button></div></td>
+              </tr>
+              <tr data-status="active" data-pool="BDG-PST" data-name="irwan saputra">
+                <td class="td-mono">D09</td>
+                <td>
+                  <div class="flex-center gap-8">
+                    <div style="width:32px;height:32px;background:#FEF2F2;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#EF4444;flex-shrink:0;">IS</div>
+                    <div>
+                      <div class="font-semibold">Irwan Saputra</div>
+                      <div style="font-size:11px;color:var(--color-error-text);">⚠ Rest conflict on TR-007</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="pool-tag">BDG-PST</span></td>
+                <td><span class="badge success"><span class="badge-dot"></span>Active</span></td>
+                <td class="td-muted">SIM B2 Umum</td>
+                <td class="td-muted">14 Jul 2027</td>
+                <td class="td-muted">8 hrs</td>
+                <td style="color:var(--color-error-text);font-weight:600;font-size:13px;">Mar 26, 10:30 ⚠️</td>
+                <td><div style="display:flex;gap:6px;"><button class="btn btn-ghost btn-sm">Edit</button><button class="btn btn-ghost btn-sm">View</button></div></td>
+              </tr>
+              <tr data-status="active" data-pool="BDG-BBT" data-name="joko purnomo">
+                <td class="td-mono">D10</td>
+                <td>
+                  <div class="flex-center gap-8">
+                    <div style="width:32px;height:32px;background:#EFF4FD;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#1E64DC;flex-shrink:0;">JP</div>
+                    <span class="font-semibold">Joko Purnomo</span>
+                  </div>
+                </td>
+                <td><span class="pool-tag">BDG-BBT</span></td>
+                <td><span class="badge success"><span class="badge-dot"></span>Active</span></td>
+                <td class="td-muted">SIM B2 Umum</td>
+                <td class="td-muted">28 Feb 2028</td>
+                <td class="td-muted">8 hrs</td>
+                <td class="td-muted">Mar 25, 20:00</td>
+                <td><div style="display:flex;gap:6px;"><button class="btn btn-ghost btn-sm">Edit</button><button class="btn btn-ghost btn-sm">View</button></div></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script>
+  const search = document.getElementById('driverSearch');
+  const statusF = document.getElementById('statusFilter');
+  const poolF   = document.getElementById('poolFilter');
+
+  function filterDrivers() {
+    const q = search.value.toLowerCase();
+    const s = statusF.value;
+    const p = poolF.value;
+    document.querySelectorAll('#driverTable tbody tr').forEach(tr => {
+      const nameMatch   = tr.dataset.name.includes(q);
+      const statusMatch = s === 'all' || tr.dataset.status === s;
+      const poolMatch   = p === 'all' || tr.dataset.pool === p;
+      tr.style.display  = (nameMatch && statusMatch && poolMatch) ? '' : 'none';
+    });
+  }
+
+  search.addEventListener('input', filterDrivers);
+  statusF.addEventListener('change', filterDrivers);
+  poolF.addEventListener('change', filterDrivers);
+</script>
+</body>
+</html>

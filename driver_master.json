@@ -1,0 +1,62 @@
+[
+  {
+    "driver_id": "D01", "name": "Budi Santoso", "home_pool": "JKT-FX",
+    "status": "active", "license_type": "SIM B2 Umum",
+    "license_expiry": "2027-08-15", "max_daily_hours": 8,
+    "last_trip_end_datetime": "2026-03-25T18:30:00"
+  },
+  {
+    "driver_id": "D02", "name": "Andi Pratama", "home_pool": "JKT-KG",
+    "status": "active", "license_type": "SIM B2 Umum",
+    "license_expiry": "2027-03-20", "max_daily_hours": 8,
+    "last_trip_end_datetime": "2026-03-25T20:00:00"
+  },
+  {
+    "driver_id": "D03", "name": "Rizky Hidayat", "home_pool": "JKT-CLD",
+    "status": "active", "license_type": "SIM B2 Umum",
+    "license_expiry": "2028-01-10", "max_daily_hours": 8,
+    "last_trip_end_datetime": "2026-03-25T17:00:00"
+  },
+  {
+    "driver_id": "D04", "name": "Agus Setiawan", "home_pool": "BDG-PST",
+    "status": "active", "license_type": "SIM B2 Umum",
+    "license_expiry": "2027-06-30", "max_daily_hours": 8,
+    "last_trip_end_datetime": "2026-03-25T19:00:00"
+  },
+  {
+    "driver_id": "D05", "name": "Dedi Kurniawan", "home_pool": "BDG-CWK",
+    "status": "off", "license_type": "SIM B2 Umum",
+    "license_expiry": "2026-11-05", "max_daily_hours": 8,
+    "last_trip_end_datetime": "2026-03-24T18:00:00"
+  },
+  {
+    "driver_id": "D06", "name": "Eko Wahyudi", "home_pool": "BDG-BBT",
+    "status": "active", "license_type": "SIM B2 Umum",
+    "license_expiry": "2027-09-22", "max_daily_hours": 8,
+    "last_trip_end_datetime": "2026-03-25T16:00:00"
+  },
+  {
+    "driver_id": "D07", "name": "Fajar Nugroho", "home_pool": "JKT-FX",
+    "status": "active", "license_type": "SIM B2 Umum",
+    "license_expiry": "2028-04-18", "max_daily_hours": 8,
+    "last_trip_end_datetime": "2026-03-25T21:00:00"
+  },
+  {
+    "driver_id": "D08", "name": "Hendra Wijaya", "home_pool": "JKT-KG",
+    "status": "active", "license_type": "SIM B2 Umum",
+    "license_expiry": "2027-12-01", "max_daily_hours": 8,
+    "last_trip_end_datetime": "2026-03-25T18:30:00"
+  },
+  {
+    "driver_id": "D09", "name": "Irwan Saputra", "home_pool": "BDG-PST",
+    "status": "active", "license_type": "SIM B2 Umum",
+    "license_expiry": "2027-07-14", "max_daily_hours": 8,
+    "last_trip_end_datetime": "2026-03-26T10:30:00"
+  },
+  {
+    "driver_id": "D10", "name": "Joko Purnomo", "home_pool": "BDG-BBT",
+    "status": "active", "license_type": "SIM B2 Umum",
+    "license_expiry": "2028-02-28", "max_daily_hours": 8,
+    "last_trip_end_datetime": "2026-03-25T20:00:00"
+  }
+]
